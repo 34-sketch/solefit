@@ -1,0 +1,290 @@
+/**
+ * Global UI Enhancements
+ * - Increased text sizes for better readability
+ * - Improved pagination styling
+ * - Applied globally across all pages
+ */
+
+/* ===== GLOBAL TEXT SIZE IMPROVEMENTS ===== */
+
+/* Base font size increase */
+body {
+    font-size: 16px; /* Increased from default 14px */
+}
+
+/* Headings - slightly larger */
+h1, .h1 { font-size: 2.25rem; } /* ~36px */
+h2, .h2 { font-size: 1.875rem; } /* ~30px */
+h3, .h3 { font-size: 1.5rem; } /* ~24px */
+h4, .h4 { font-size: 1.25rem; } /* ~20px */
+h5, .h5 { font-size: 1.125rem; } /* ~18px */
+h6, .h6 { font-size: 1rem; } /* ~16px */
+
+/* Paragraph and body text */
+p, .text-body {
+    font-size: 1rem; /* 16px */
+    line-height: 1.6;
+}
+
+/* Small text - still readable */
+small, .small {
+    font-size: 0.9375rem; /* 15px instead of 12px */
+}
+
+/* Form elements - larger for better usability */
+.form-control,
+.form-select,
+.form-store,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="search"],
+textarea,
+select {
+    font-size: 1rem !important; /* 16px */
+    padding: 0.75rem 1rem !important;
+}
+
+/* Buttons - larger text */
+.btn,
+.btn-store,
+.btn-admin-primary,
+button {
+    font-size: 1rem !important; /* 16px */
+    padding: 0.75rem 1.5rem !important;
+}
+
+.btn-sm {
+    font-size: 0.9375rem !important; /* 15px */
+    padding: 0.5rem 1rem !important;
+}
+
+.btn-lg {
+    font-size: 1.125rem !important; /* 18px */
+    padding: 1rem 2rem !important;
+}
+
+/* Table text */
+.table,
+.table-admin {
+    font-size: 1rem; /* 16px */
+}
+
+.table th,
+.table-admin th {
+    font-size: 1rem; /* 16px */
+    font-weight: 600;
+}
+
+.table td,
+.table-admin td {
+    font-size: 0.9375rem; /* 15px */
+    padding: 1rem !important;
+}
+
+/* Navigation links */
+.nav-link,
+.store-nav .nav-links a,
+.admin-sidebar .nav-link {
+    font-size: 1rem !important; /* 16px */
+}
+
+/* Card text */
+.card-title,
+.product-card .card-title {
+    font-size: 1.125rem !important; /* 18px */
+}
+
+.card-text,
+.product-card .card-text {
+    font-size: 1rem !important; /* 16px */
+}
+
+/* Price text - make it prominent */
+.price,
+.product-card .price {
+    font-size: 1.5rem !important; /* 24px */
+}
+
+/* Badge text */
+.badge {
+    font-size: 0.875rem !important; /* 14px */
+    padding: 0.4rem 0.75rem !important;
+}
+
+/* Labels */
+label,
+.form-label {
+    font-size: 1rem !important; /* 16px */
+    font-weight: 500;
+}
+
+/* Alert messages */
+.alert,
+.alert-store,
+.alert-store-success,
+.alert-store-danger,
+.alert-store-warning,
+.alert-store-info {
+    font-size: 1rem !important; /* 16px */
+}
+
+/* List items */
+li {
+    font-size: 1rem; /* 16px */
+}
+
+/* Links */
+a {
+    font-size: inherit; /* Inherit from parent */
+}
+
+/* Dropdown items */
+.dropdown-item {
+    font-size: 1rem; /* 16px */
+}
+
+/* Breadcrumb */
+.breadcrumb-item {
+    font-size: 1rem; /* 16px */
+}
+
+/* ===== PAGINATION STYLING IMPROVEMENTS ===== */
+
+/* Pagination container */
+.pagination {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+/* Pagination links */
+.page-link {
+    font-size: 1rem !important; /* 16px */
+    padding: 0.75rem 1rem !important;
+    border-radius: 8px !important;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    margin: 0 0.25rem;
+}
+
+/* Dark theme pagination for store */
+.store-main .pagination .page-link {
+    background: var(--bg-card, #141414) !important;
+    border: 1px solid var(--border, rgba(255,255,255,.08)) !important;
+    color: var(--text, #fafafa) !important;
+}
+
+.store-main .pagination .page-link:hover {
+    background: var(--accent, #ff3d00) !important;
+    border-color: var(--accent, #ff3d00) !important;
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+.store-main .pagination .page-item.active .page-link {
+    background: var(--accent, #ff3d00) !important;
+    border-color: var(--accent, #ff3d00) !important;
+    color: white !important;
+    font-weight: 600;
+}
+
+.store-main .pagination .page-item.disabled .page-link {
+    background: var(--bg-card, #141414) !important;
+    border-color: var(--border, rgba(255,255,255,.08)) !important;
+    color: var(--text-muted, #d4d4d4) !important;
+    opacity: 0.5;
+}
+
+/* Admin pagination styling */
+.admin-main .pagination .page-link {
+    background: var(--bg-card, #141414) !important;
+    border: 1px solid var(--border, rgba(255,255,255,.08)) !important;
+    color: var(--text, #fafafa) !important;
+}
+
+.admin-main .pagination .page-link:hover {
+    background: var(--accent, #ff3d00) !important;
+    border-color: var(--accent, #ff3d00) !important;
+    color: white !important;
+}
+
+.admin-main .pagination .page-item.active .page-link {
+    background: var(--accent, #ff3d00) !important;
+    border-color: var(--accent, #ff3d00) !important;
+    color: white !important;
+}
+
+.admin-main .pagination .page-item.disabled .page-link {
+    opacity: 0.5;
+}
+
+/* Pagination info text */
+.pagination-info {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: var(--text-muted, #d4d4d4);
+}
+
+/* Responsive pagination */
+@media (max-width: 576px) {
+    .pagination {
+        font-size: 0.875rem;
+    }
+    
+    .page-link {
+        padding: 0.5rem 0.75rem !important;
+        font-size: 0.875rem !important;
+    }
+}
+
+/* ===== MOBILE RESPONSIVENESS ===== */
+@media (max-width: 768px) {
+    /* Slightly smaller on mobile but still readable */
+    body {
+        font-size: 15px;
+    }
+    
+    h1, .h1 { font-size: 2rem; }
+    h2, .h2 { font-size: 1.75rem; }
+    h3, .h3 { font-size: 1.5rem; }
+    
+    .price,
+    .product-card .price {
+        font-size: 1.375rem !important;
+    }
+}
+
+/* ===== ACCESSIBILITY IMPROVEMENTS ===== */
+
+/* Focus states - more visible */
+*:focus {
+    outline: 2px solid var(--accent, #ff3d00);
+    outline-offset: 2px;
+}
+
+button:focus,
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--accent, #ff3d00);
+    outline-offset: 2px;
+}
+
+/* Better line height for readability */
+p, li, td, th, .card-text {
+    line-height: 1.6;
+}
+
+/* Ensure minimum touch target size (44x44px) */
+.btn,
+.btn-store,
+.page-link,
+a.btn {
+    min-height: 44px;
+    min-width: 44px;
+}
